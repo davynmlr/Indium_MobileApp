@@ -93,7 +93,7 @@ export default function FriendsScreen({ navigation }: any) {
           renderItem={({ item }) => <UserRow user={item} />}
           keyboardShouldPersistTaps="handled"
           ListEmptyComponent={
-            isSearching ? null : <Text style={styles.empty}>No users found.</Text>
+            isSearching ? undefined : <Text style={styles.empty}>No users found.</Text>
           }
         />
       ) : (
