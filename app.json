@@ -6,11 +6,6 @@
     "orientation": "portrait",
     "icon": "./assets/logo.png",
     "userInterfaceStyle": "light",
-    "splash": {
-      "image": "./assets/logo.png",
-      "resizeMode": "contain",
-      "backgroundColor": "#14181c"
-    },
     "ios": {
       "supportsTablet": true
     },
@@ -35,7 +30,16 @@
           "microphonePermission": false
         }
       ],
-      "expo-font"
+      "expo-font",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/logo.png",
+          "resizeMode": "contain",
+          "imageWidth": 200,
+          "backgroundColor": "#14181c"
+        }
+      ]
     ]
   }
 }
